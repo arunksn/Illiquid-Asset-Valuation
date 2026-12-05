@@ -1,7 +1,7 @@
-**Candidate Name:** [Kumar Shreenagesh]  
-**Institution & Roll Identifier:** Vellore institute of technology,AP | 23BCE9201 
-**GitHub Repository Link:** [https://github.com/arunksn/Illiquid-Asset-Valuation]  
-**Target Commit Hash:** [SHA]
+- **Candidate Name:** [Kumar Shreenagesh]  
+- **Institution & Roll Identifier:** Vellore institute of technology,AP | 23BCE9201 
+- **GitHub Repository Link:** [https://github.com/arunksn/Illiquid-Asset-Valuation]  
+- **Target Commit Hash:** [SHA]
 
 ## 1. Problem Definition
 
